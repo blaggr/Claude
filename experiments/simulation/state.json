@@ -3,7 +3,37 @@
   "start_bankroll": 100.0,
   "busted": false,
   "pending_plan": null,
-  "open_events": [],
+  "open_events": [
+    {
+      "post_id": "117753510317091760",
+      "post_ts": "2026-12-09T00:26:15.297000+00:00",
+      "headline": "To Members of the Federal Reserve Board:These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Inter",
+      "signal": {
+        "topic": "fed",
+        "valence": -1.0,
+        "intensity": 3.0,
+        "matched": [
+          "low interest rates",
+          "high interest rates",
+          "unfair",
+          "disaster",
+          "should not stifle our growth",
+          "out of business",
+          "immediate nullified"
+        ]
+      },
+      "legs": [
+        {
+          "instrument": "GLD",
+          "side": "BUY",
+          "weight": 1.0,
+          "probability": 0.83,
+          "expected_move_pct": 1.5,
+          "trail_pct": 0.006000000000000001
+        }
+      ]
+    }
+  ],
   "processed_ids": [
     "116732777898985789",
     "116733724226062708",
@@ -1975,10 +2005,23 @@
     "117743183635170489",
     "117746341996913644",
     "117746419851110130",
-    "117746495643766092"
+    "117746495643766092",
+    "117750307054553210",
+    "117750459401151560",
+    "117750463738701414",
+    "117750464730289451",
+    "117750467160510419",
+    "117750475055491661",
+    "117750480295214224",
+    "117750483210364061",
+    "117750500509776297",
+    "117750591710400921",
+    "117750593870113515",
+    "117750595489259961",
+    "117752493091325753"
   ],
-  "last_run": "2026-12-08T04:15:17+00:00",
-  "days": 125,
+  "last_run": "2026-12-09T01:15:26+00:00",
+  "days": 126,
   "wins": 45,
   "trades": 102
 }
